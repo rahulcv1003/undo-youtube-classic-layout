@@ -1,10 +1,8 @@
 # Undo: Classic Layout for YouTube
 
-Development version 0.1.4. Restores the familiar desktop watch layout when the observed October 2026 layout is detected. Classic and unknown layouts are left alone. This version connects privacy-reviewed diagnostics to the public GitHub error form, retaining the theater/miniplayer, refresh/navigation and UI improvements.
+A Chrome extension that restores the familiar desktop watch layout when it recognises a supported YouTube layout. It keeps the original page UI working and lets you switch the restoration off from the extension menu.
 
-After rebuilding, click the extension's **Reload** button at `chrome://extensions`, then refresh the video. Refreshing the video alone continues using the previously loaded extension code.
-
-**This is a local development build, not a store-ready release.** Normal-page live discovery and fixture integration tests are implemented. Playlist, live chat, premieres, disabled comments, full compatibility/performance checks and the release matrix are still open. See [test results](docs/TEST-RESULTS.md).
+**Status:** Development build 0.1.4. Tested on supported standard watch pages. See the [test results](docs/TEST-RESULTS.md) for coverage and compatibility gaps.
 
 ## Load the development build
 
